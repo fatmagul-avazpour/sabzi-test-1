@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@layer components{
+    .container{
+        margin: 0 auto;
+        max-width: 1024px;
+        padding: 10px;
+    }
+    .hover-tabs-menu{
+        @apply hover:text-brand transition-all ease-in delay-75 duration-100
+    }
+    .timer-style{
+        @apply flex flex-col items-center justify-center border border-white/50 size-12 lg:size-14 rounded-lg bg-white/10
+    }
+    .justify-between-custom{
+        @apply flex items-center justify-between;
+    }
+    .flex-center{
+        @apply flex items-center justify-center
+    }
+    .rounded-custom{
+        border-radius: 8px 8px 25px 25px;
+    }
+}
+
+@layer base{
+@font-face {
+    font-family: "vazir-light";
+    src: url("../public/fonts/vazir/Vazir-Light.woff") format("woff");
+    font-display: swap;
+}
+@font-face {
+    font-family: "vazir-bold";
+    src: url("../public/fonts/vazir/Vazir-Bold.woff") format("woff");
+    font-display: swap;
+}
+@font-face {
+    font-family: "vazir-thin";
+    src: url("../public/fonts/vazir/Vazir-Thin.woff") format("woff");
+    font-display: swap;
+}
+@font-face {
+    font-family: "vazir-medium";
+    src: url("../public/fonts/vazir/Vazir-Medium.woff") format("woff");
+    font-display: swap;
+}
+@font-face {
+    font-family: "vazir-number";
+    src: url("../public/fonts/vazir/Vazir-Medium-FD-WOL.woff") format("woff");
+     font-display: swap;
+}
+}
+@theme{
+    --color-brand:#1EB35B;
+    --color-black-custom:#242424;
+    --font-vazirlight:"vazir-light";
+    --font-vazirThin: "vazir-thin";
+    --font-vazirBold:"vazir-bold";
+    --font-vazirMedium:"vazir-medium";
+    --font-vazirNumber:"vazir-number"
+}

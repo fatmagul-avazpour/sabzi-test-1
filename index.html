@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="icon" type="image/svg" href="./public/imgs/logo.svg">
+    <title>آکادمی آموزش برنامه نویسی سبزلرن {از صفر تا استخدام} | Sabzlearn</title>
+</head>
+<body class="bg-gray-50">
+    <!-- festival header text -->
+   <header class="text-white w-full  bg-brand  min-h-20 flex items-center justify-center">
+        <div class="container flex flex-col md:flex-row items-center md:justify-between gap-3">
+            <!-- festival  text -->
+            <div class="flex items-center justify-center gap-x-1 lg:gap-x-2">
+                <span>
+                    <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-6 animate-pulse hidden sm:block" style="font-size:1rem;" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none"><path d="M12.0186 2.91C8.70862 2.91 6.01862 5.6 6.01862 8.91V11.8C6.01862 12.41 5.75862 13.34 5.44862 13.86L4.29862 15.77C3.58862 16.95 4.07862 18.26 5.37862 18.7C9.68862 20.14 14.3386 20.14 18.6486 18.7C19.8586 18.3 20.3886 16.87 19.7286 15.77L18.5786 13.86C18.2786 13.34 18.0186 12.41 18.0186 11.8V8.91C18.0186 5.61 15.3186 2.91 12.0186 2.91Z" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"></path>
+                     <path d="M13.8719 3.2C13.5619 3.11 13.2419 3.04 12.9119 3C11.9519 2.88 11.0319 2.95 10.1719 3.2C10.4619 2.46 11.1819 1.94 12.0219 1.94C12.8619 1.94 13.5819 2.46 13.8719 3.2Z" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                      <path d="M15.0195 19.06C15.0195 20.71 13.6695 22.06 12.0195 22.06C11.1995 22.06 10.4395 21.72 9.89953 21.18C9.35953 20.64 9.01953 19.88 9.01953 19.06" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"></path></g></svg>
+                </span>
+                <span class="font-vazirMedium text-sm text-center md:text-right leading-7 ">
+                    جشنواره جمعه سبز سبزلرن شروع شد؛ 70٪ تخفیف روی بیش از 100 دوره آموزشی، فقط تا 16 آذر! 💚
+                </span>
+            </div>
+            <!-- timer box -->
+            <div class="flex items-center  gap-x-2">
+              <!-- seconds -->
+              <div class="timer-style">
+                <span class="seconds font-vazirNumber ">00</span>
+                <span class="text-xs">ثانیه </span>
+              </div>
+              <!-- minutes -->
+              <div class="timer-style">
+                <span  class="minutes font-vazirNumber">00</span>
+                <span   class="text-xs">دقیقه </span>
+              </div>
+              <!-- hours -->
+              <div class="timer-style">
+                <span  class="hours font-vazirNumber">00</span>
+                <span  class="text-xs">ساعت </span>
+              </div>
+              <!-- days -->
+              <div class="timer-style">
+                <span  class="days font-vazirNumber">00</span>
+                <span  class="text-xs">روز </span>
+              </div>
+            </div>
+        </div>
+   </header>
+   <!-- navbar -->
+    <nav class="border-b border-b-black/10 h-20 md:h-24 flex items-center">
+        <div class="container flex items-center justify-between">
+                <!-- mobile menu icon -->
+                 <div class="mobile-menu-icon flex md:hidden ">
+                  <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-6 md:size-7" style="font-size:1rem;" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none"><path d="M3 7H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+                      <path d="M3 12H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+                      <path d="M3 17H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></g></svg>
+                 </div>
+                 <div class="menu-mobile  z-50  translate-x-full opacity-0 invisible transition-all ease-in delay-100 duration-100 fixed top-0 right-0 bottom-0 min-h-screen bg-white w-64 overflow-y-auto">
+                  <div class=" mx-auto">
+                    <!-- login btn -->
+                       <a href="./login.html" class="login-menu flex items-center justify-center gap-x-3 bg-gray-100 w-full h-20">
+                        <span class="font-vazirMedium text-gray-700 text-base">ورود یا ثبت نام</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear" width="0.95em" height="1em" viewBox="0 0 16 17" style="font-size: 1rem;"><g fill="none"><path d="M6.38065 4.39084L2.33398 8.43751L6.38065 12.4842" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path d="M13.6673 8.4375H2.44727" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                       </a>
+                  </div>
+                  <div class="container p-4 bg-white">
+                        <h3 class="text-brand font-vazirMedium py-4">دسته بندی ها</h3>
+                        <div class="flex flex-col gap-y-4.5 text-black-custom text-sm">
+                          <a href="" class="justify-between-custom">
+                            <span>فرانت اند </span>
+                            <span>
+                              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-4 rotate-90" width="1em" height="1em" viewBox="0 0 24 24" style="font-size: 1rem;"><g fill="none"><path d="M19.92 8.94995L13.4 15.47C12.63 16.24 11.37 16.24 10.6 15.47L4.08002 8.94995" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                            </span>
+                          </a>
+                          <a href="" class="justify-between-custom">
+                            <span>بک اند </span>
+                            <span>
+                              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-4 rotate-90" width="1em" height="1em" viewBox="0 0 24 24" style="font-size: 1rem;"><g fill="none"><path d="M19.92 8.94995L13.4 15.47C12.63 16.24 11.37 16.24 10.6 15.47L4.08002 8.94995" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                            </span>
+                          </a>
+                          <a href="" class="justify-between-custom">
+                            <span> برنامه نویسی </span>
+                            <span>
+                              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-4 rotate-90" width="1em" height="1em" viewBox="0 0 24 24" style="font-size: 1rem;"><g fill="none"><path d="M19.92 8.94995L13.4 15.47C12.63 16.24 11.37 16.24 10.6 15.47L4.08002 8.94995" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                            </span>
+                          </a>
+                          <a href="" class="justify-between-custom">
+                            <span> مهارت های کاربردی </span>
+                            <span>
+                              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-4 rotate-90" width="1em" height="1em" viewBox="0 0 24 24" style="font-size: 1rem;"><g fill="none"><path d="M19.92 8.94995L13.4 15.47C12.63 16.24 11.37 16.24 10.6 15.47L4.08002 8.94995" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                            </span>
+                          </a>
+                          <a href="" class="justify-between-custom">
+                            <span> سیسم عامل </span>
+                            <span>
+                              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-4 rotate-90" width="1em" height="1em" viewBox="0 0 24 24" style="font-size: 1rem;"><g fill="none"><path d="M19.92 8.94995L13.4 15.47C12.63 16.24 11.37 16.24 10.6 15.47L4.08002 8.94995" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                            </span>
+                          </a>
+                          <a href="" class="justify-between-custom">
+                            <span> موبایل و آی او اس </span>
+                            <span>
+                              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-4 rotate-90" width="1em" height="1em" viewBox="0 0 24 24" style="font-size: 1rem;"><g fill="none"><path d="M19.92 8.94995L13.4 15.47C12.63 16.24 11.37 16.24 10.6 15.47L4.08002 8.94995" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                            </span>
+                          </a>
+                          <a href="" class="justify-between-custom">
+                            <span> امنیت </span>
+                            <span>
+                              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-4 rotate-90" width="1em" height="1em" viewBox="0 0 24 24" style="font-size: 1rem;"><g fill="none"><path d="M19.92 8.94995L13.4 15.47C12.63 16.24 11.37 16.24 10.6 15.47L4.08002 8.94995" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                            </span>
+                          </a>
+                          <a href="" class="justify-between-custom">
+                            <span> طراحی محصول </span>
+                            <span>
+                              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-4 rotate-90" width="1em" height="1em" viewBox="0 0 24 24" style="font-size: 1rem;"><g fill="none"><path d="M19.92 8.94995L13.4 15.47C12.63 16.24 11.37 16.24 10.6 15.47L4.08002 8.94995" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                            </span>
+                          </a>
+                          <a href="" class="justify-between-custom">
+                            <span> دیجیتال مارکتینگ </span>
+                            <span>
+                              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-4 rotate-90" width="1em" height="1em" viewBox="0 0 24 24" style="font-size: 1rem;"><g fill="none"><path d="M19.92 8.94995L13.4 15.47C12.63 16.24 11.37 16.24 10.6 15.47L4.08002 8.94995" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                            </span>
+                          </a>
+                          <a href="" class="justify-between-custom">
+                            <span> شبکه </span>
+                            <span>
+                              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-4 rotate-90" width="1em" height="1em" viewBox="0 0 24 24" style="font-size: 1rem;"><g fill="none"><path d="M19.92 8.94995L13.4 15.47C12.63 16.24 11.37 16.24 10.6 15.47L4.08002 8.94995" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                            </span>
+                          </a>
+                           <a href="" class="justify-between-custom">
+                            <span> مقالات </span>
+                            <span>
+                              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-4 rotate-90" width="1em" height="1em" viewBox="0 0 24 24" style="font-size: 1rem;"><g fill="none"><path d="M19.92 8.94995L13.4 15.47C12.63 16.24 11.37 16.24 10.6 15.47L4.08002 8.94995" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                            </span>
+                          </a>
+                           <a href="" class="justify-between-custom">
+                            <span> درباره ما  </span>
+                            <span>
+                              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-4 rotate-90" width="1em" height="1em" viewBox="0 0 24 24" style="font-size: 1rem;"><g fill="none"><path d="M19.92 8.94995L13.4 15.47C12.63 16.24 11.37 16.24 10.6 15.47L4.08002 8.94995" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                            </span>
+                          </a>
+                        </div>
+                  </div>
+                 </div>
+
+              <!-- logo & tbs menu -->
+               <div class="flex items-center gap-x-4">
+                <!-- logo -->
+                <a href="#" class="">
+                    <img src="./public/imgs/sabzlearn-logo.svg" class="w-36 h-8 md:h-auto md:w-auto alt="">
+                </a>
+                <!-- tabs -->
+                 <div class="hidden md:flex items-center gap-x-3 lg:gap-x-7 font-medium text-sm tracking-wider text-gray-800">
+                    <a href="" class="flex items-center justify-center gap-x-1 hover-tabs-menu">دوره های آموزشی
+                        <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear transition-transform" style="font-size:1rem;" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none"><path d="M19.92 8.94995L13.4 15.47C12.63 16.24 11.37 16.24 10.6 15.47L4.08002 8.94995" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                    </a>
+                    <a href="" class="hover-tabs-menu">شروع برنامه نویسی</a>
+                    <a href="" class="hover-tabs-menu">مقالات</a>
+                    <a href="" class="hover-tabs-menu">درباره ما </a>
+                 </div>
+               </div>
+               <!-- cartshop & login/sign in -->
+               <div class="flex items-center justify-center gap-x-2 lg:gap-x-4">
+                <!-- cartshop icon -->
+                   <a href="">
+                    <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-6 md:size-7" width="1em" height="1em" viewBox="0 0 24 24" style="font-size: 1rem;"><g fill="none"><path d="M2 2H3.74001C4.82001 2 5.67 2.93 5.58 4L4.75 13.96C4.61 15.59 5.89999 16.99 7.53999 16.99H18.19C19.63 16.99 20.89 15.81 21 14.38L21.54 6.88C21.66 5.22 20.4 3.87 18.73 3.87H5.82001" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                     <path d="M16.25 22C16.9404 22 17.5 21.4404 17.5 20.75C17.5 20.0596 16.9404 19.5 16.25 19.5C15.5596 19.5 15 20.0596 15 20.75C15 21.4404 15.5596 22 16.25 22Z" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                     <path d="M8.25 22C8.94036 22 9.5 21.4404 9.5 20.75C9.5 20.0596 8.94036 19.5 8.25 19.5C7.55964 19.5 7 20.0596 7 20.75C7 21.4404 7.55964 22 8.25 22Z" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                       <path d="M9 8H21" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                   </a>
+                   <!-- signin/login btn -->
+                       <a href="./login.html" class="hidden md:flex border border-brand text-brand font-vazirMedium px-3 py-1.5  lg:px-4 lg:py-2 rounded-lg text-sm">ورود | ثبت نام</a>
+               </div>
+        </div>
+    </nav>
+    <!-- main content -->
+    <main>
+      <!-- banner content -->
+      <section class="my-10">
+        <div class="container flex flex-col-reverse items-center lg:flex-row justify-between gap-x-10 ">
+          <!-- banner text -->
+          <div class="w-full lg:w-1/2">
+            <!-- title -->
+            <h class="title text-xl/10 sm:text-2xl/11 md:text-3xl/12 text-center lg:text-4xl/14 font-vazirBold text-black-custom mb-10">
+            <span class="text-brand border border-dashed p-1">برنامه نویسی</span>
+                رو همین امروز
+                شروع کن و مسیر شغلی‌ات رو بساز!
+            </h>
+            <!-- description -->
+            <p class="banner-description text-base/7 text-gray-500 font-vazirMedium">با آموزش‌های پروژه‌محور و فارسی سبــزلرن، قدم‌به‌قدم تا بازار کار در کنار تو هستیم. بدون اتلاف وقت، یاد بگیر و وارد دنیای برنامه‌نویسی شو.</p>
+             <!-- search box -->
+            <div class="input-search-box bg-white w-full flex items-center gap-x-3 my-6 rounded-lg p-1">
+              <input class="w-full outline-0 placeholder:font-vazirMedium p-3 placeholder:text-sm" type="text" placeholder="دنبال چه دوره ای میگردی؟"/>
+                  <div class="text-brand bg-brand/20 p-2 rounded-md">
+                     <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-4" style="font-size:1rem;" width="1em" height="1em" viewBox="0 0 16 16"><g fill="none"><path d="M7.66732 14C11.1651 14 14.0007 11.1645 14.0007 7.66667C14.0007 4.16887 11.1651 1.33334 7.66732 1.33334C4.16951 1.33334 1.33398 4.16887 1.33398 7.66667C1.33398 11.1645 4.16951 14 7.66732 14Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M14.6673 14.6667L13.334 13.3333" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                  </div>
+             </div>
+              <!-- banner items -->
+                 <div class="flex lg:flex-row flex-col items-center gap-y-3 sm:justify-between-custom  gap-x-4 py-7 font-vazirlight">
+                  <div class="flex items-center gap-x-1" >
+                    <div >
+                      <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--accent size-5 sm:size-6" style="font-size:1rem;" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none"><path d="M17 10H19C21 10 22 9 22 7V5C22 3 21 2 19 2H17C15 2 14 3 14 5V7C14 9 15 10 17 10Z" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                           <path d="M5 22H7C9 22 10 21 10 19V17C10 15 9 14 7 14H5C3 14 2 15 2 17V19C2 21 3 22 5 22Z" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                           <path d="M6 10C8.20914 10 10 8.20914 10 6C10 3.79086 8.20914 2 6 2C3.79086 2 2 3.79086 2 6C2 8.20914 3.79086 10 6 10Z" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                           <path d="M18 22C20.2091 22 22 20.2091 22 18C22 15.7909 20.2091 14 18 14C15.7909 14 14 15.7909 14 18C14 20.2091 15.7909 22 18 22Z" stroke="#1EB35B" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                    </div>
+                   <span class="text-xs"> 100+ موضوع مختلف</span>
+                  </div>
+                   <div class="flex items-center gap-x-1" >
+                    <div >
+                      <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--accent size-5 sm:size-6" style="font-size:1rem;" width="1.05em" height="1em" viewBox="0 0 25 24"><g fill="none"><path d="M22.5 16.74V4.67001C22.5 3.47001 21.52 2.58001 20.33 2.68001H20.27C18.17 2.86001 14.98 3.93001 13.2 5.05001L13.03 5.16001C12.74 5.34001 12.26 5.34001 11.97 5.16001L11.72 5.01001C9.94 3.90001 6.76 2.84001 4.66 2.67001C3.47 2.57001 2.5 3.47001 2.5 4.66001V16.74C2.5 17.7 3.28 18.6 4.24 18.72L4.53 18.76C6.7 19.05 10.05 20.15 11.97 21.2L12.01 21.22C12.28 21.37 12.71 21.37 12.97 21.22C14.89 20.16 18.25 19.05 20.43 18.76L20.76 18.72C21.72 18.6 22.5 17.7 22.5 16.74Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                         <path d="M12.5 5.49001V20.49" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                         <path d="M8.25 8.49001H6" stroke="#1EB35B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                         <path d="M9 11.49H6" stroke="#1EB35B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                    </div>
+                   <span class="text-xs"> آموزش ویژه بازار کار </span>
+                  </div>
+                   <div class="flex items-center  gap-x-1" >
+                    <div >
+                      <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--accent size-5 sm:size-6" style="font-size:1rem;" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none"><path d="M12.0001 7.89001L10.9301 9.75001C10.6901 10.16 10.8901 10.5 11.3601 10.5H12.6301C13.1101 10.5 13.3001 10.84 13.0601 11.25L12.0001 13.11" stroke="#1EB35B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                         <path d="M8.29938 18.04V16.88C5.99938 15.49 4.10938 12.78 4.10938 9.89999C4.10938 4.94999 8.65938 1.06999 13.7994 2.18999C16.0594 2.68999 18.0394 4.18999 19.0694 6.25999C21.1594 10.46 18.9594 14.92 15.7294 16.87V18.03C15.7294 18.32 15.8394 18.99 14.7694 18.99H9.25938C8.15938 19 8.29938 18.57 8.29938 18.04Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                         <path d="M8.5 22C10.79 21.35 13.21 21.35 15.5 22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+                    </div>
+                   <span class="text-xs">مجهز به هوش مصنوعی</span>
+                  </div>
+                 </div>
+            </div>
+          <!-- banner img -->
+           <div class="w-1/2 ">
+            <img src="./public/imgs/young-man.webp" alt="">
+           </div>
+        </div>
+      </section>
+      <!-- last courses -->
+      <section>
+       <div class="container">
+        <!-- courses title -->
+        <div class="flex items-center justify-between gap-x-4 w-full h-10 mb-10 pb-5">
+          <span class="flex items-center gap-x-1 shrink-0 text-lg md:text-2xl font-vazirBold" >آخرین <span class="text-brand">دوره های سبزلرن</span> </span>
+          <div class=" w-full h-0.5 bg-gray-200 hidden md:block"></div>
+          <a href="" class="flex items-center justify-center gap-x-1 shrink-0 hover">
+            <span class="flex items-center text-xs md:text-base">همه دوره ها</span>
+            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--linear size-3.5" style="font-size:1rem;" width="0.95em" height="1em" viewBox="0 0 16 17"><g fill="none"><path d="M6.38065 4.39084L2.33398 8.43751L6.38065 12.4842" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M13.6673 8.4375H2.44727" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+          </a>
+        </div>
+        <!-- cards -->
+         <div class="courses-container grid grid-cols-2 md:grid-cols-3 gap-5">
+           <!-- load from js -->
+         </div>
+       </div>
+      </section>
+    </main>
+    <!-- overlay -->
+    <div class="overLay hidden bg-black/20 fixed inset-0 w-full h-full z-40">
+    </div>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+   <script type="module" src="./public/js/app.js"></script>
+   
+</body>
+</html>

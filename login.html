@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="icon" type="image/svg" href="./public/imgs/logo.svg">
+
+    <title>ورود به حساب کاربری - سبزلرن</title>
+</head>
+
+<body class="bg-gray-50 flex items-center justify-center min-h-screen">
+
+    <div class="flex flex-col items-center p-4">
+        <div>
+            <img src="./public/imgs/sabzlearn-logo.svg" alt="سبزلرن">
+        </div>
+        <div class="relative w-[300px] sm:w-[350px] mt-10">
+
+           
+            <div class="absolute top-0 w-full h-24 bg-brand rounded-custom">
+            </div>
+
+            
+            <div class="relative z-10 bg-white shadow-2xl p-4 rounded-lg w-[90%] mx-auto mt-5">
+
+                <form action="" class="flex flex-col">
+
+                    <div class="flex items-center flex-col gap-y-1 pb-3">
+
+                        <div class="title ">
+                            <h1 class="font-vazirMedium text-xl text-gray-800 pt-4">
+                                ورود به حساب کاربری
+                            </h1>
+                        </div>
+
+                        <div class="text-xs text-gray-600 pt-1 pb-5">
+                            <span>هنوز ثبت نام نکرده اید؟</span>
+                            <a href="" class="text-brand">ثبت نام</a>
+                        </div>
+
+                    </div>
+
+                    <div class="flex flex-col gap-y-2 w-full">
+
+                        <label class="text-xs  mb-2 font-vazirMedium text-gray-500 tracking-wider" for="numberOrEmail">
+                            شماره موبایل یا ایمیلتان را وارد کنید
+                        </label>
+
+                        <input
+                            class="outline-0 border border-gray-300 rounded-lg w-full py-1 px-2"
+                            type="text"
+                            name="numberOrEmail"
+                            id="numberOrEmail"
+                        >
+
+                    </div>
+
+                    <div class="w-full pt-5">
+
+                        <button
+                            type="submit"
+                            class="bg-black py-2 text-xs sm:text-sm font-vazirMedium text-white rounded-lg w-full"
+                        >
+                            ادامه و ورود به حساب
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+        <p class="text-xs mt-6 font-vazirMedium"> با عضویت در سایت، <a href="#" class="text-brand underline">قوانین</a> و شرایط سبزلرن را پذیرفته‌اید. </p>
+
+    </div>
+  
+    <script src="./public/js/app.js"></script>
+
+</body>
+</html>
